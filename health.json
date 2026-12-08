@@ -2,22 +2,22 @@
   {
     "name": "csv",
     "version": "0.1.2",
-    "compiler": "0.1.7",
+    "compiler": "0.1.8",
     "status": "ok",
-    "checkedAt": "2026-11-21T00:50:49.514Z"
+    "checkedAt": "2026-12-08T15:37:46.635Z"
   },
   {
     "name": "mathanim",
     "version": "0.2.0",
-    "compiler": "0.1.7",
+    "compiler": "0.1.8",
     "status": "ok",
-    "checkedAt": "2026-11-21T00:50:49.514Z"
+    "checkedAt": "2026-12-08T15:37:46.635Z"
   },
   {
     "name": "svg",
     "version": "0.2.0",
-    "compiler": "0.1.7",
+    "compiler": "0.1.8",
     "status": "ok",
-    "checkedAt": "2026-11-21T00:50:49.514Z"
+    "checkedAt": "2026-12-08T15:37:46.635Z"
   }
 ]
