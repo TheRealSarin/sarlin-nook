@@ -44,7 +44,7 @@
     "description": "Build SVG artwork in Sarlin with embedded copyright and attribution metadata",
     "license": "MIT",
     "repository": "https://github.com/TheRealSarin/sarlin-svg",
-    "compatible": true,
+    "compatible": null,
     "compiler": "0.1.8",
     "versions": [
       {
