@@ -113,6 +113,19 @@ test('Network use needs review', { skip: SKIP_COMPILER }, async () => {
   assert.ok(severities(scan).includes('review:network'), JSON.stringify(scan.findings))
 })
 
+test('running commands and reading the environment need review', { skip: SKIP_COMPILER }, async () => {
+  const uses = {
+    commands: 'func go() int32 {\n    return system.run("echo hi")\n}\n',
+    environment: 'func go() string {\n    return system.environment("HOME")\n}\n',
+  }
+  for (const [capability, code] of Object.entries(uses)) {
+    const name = `${capability}pkg`
+    const { scan } = await scanFixture({ [`source/${name}.sar`]: `${CLEAN_SOURCE}\n${code}` }, { name })
+    assert.deepEqual(scan.capabilities, [capability])
+    assert.ok(severities(scan).includes('review:capability-review'), JSON.stringify(scan.findings))
+  }
+})
+
 test('a require that is not listed is blocked', { skip: SKIP_COMPILER }, async () => {
   const name = 'reqpkg'
   const { ids } = await scanFixture({ 'sarlin.project': `name: ${name}\nentry: source/${name}.sar\nlanguage: 1\nrequire: ghost 1.0.0\n` }, { name })

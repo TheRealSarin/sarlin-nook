@@ -59,6 +59,8 @@
   ],
   "reviewCapabilities": [
     "network",
+    "commands",
+    "environment",
     "foreign_code"
   ],
   "supportedLanguages": [

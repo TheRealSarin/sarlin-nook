@@ -71,7 +71,7 @@ Missing labels are created on the first run. The comment is identified by the hi
 
 ## The package scan
 
-The scan gets the source through the real fetch path: a temporary local index, a temporary project that requires the package, and `sarlin check` plus `sarlin collisions`. It then reads the fetched files as data. Nothing from a package is ever executed: `sarlin check` type checks without compiling or running anything, and package tests are never run. `external C`, `external Cpp` and `external Rust` blocks, C header imports (`external C "header.h"`), `include`, `link`, `native` and `macro` lines in `sarlin.project`, and `Network.` always need a human. Reading a header that the package imports runs clang's preprocessor over it, but nothing is compiled or linked.
+The scan gets the source through the real fetch path: a temporary local index, a temporary project that requires the package, and `sarlin check` plus `sarlin collisions`. It then reads the fetched files as data. Nothing from a package is ever executed: `sarlin check` type checks without compiling or running anything, and package tests are never run. `external C`, `external Cpp` and `external Rust` blocks, C header imports (`external C "header.h"`), `include`, `link`, `native` and `macro` lines in `sarlin.project`, `Network.`, `system.run` and the environment functions of `system` always need a human. Reading a header that the package imports runs clang's preprocessor over it, but nothing is compiled or linked.
 
 Every `sarlin` call has a timeout (`sarlinTimeoutSeconds`) and an output cap; a timeout is a block.
 

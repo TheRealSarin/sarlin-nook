@@ -311,6 +311,8 @@ export function collectCapabilities(sourceFiles) {
     ['json', /\bJSON\.[a-z_]+/],
     ['csv', /\bCSV\.[a-z_]+/],
     ['network', /\bNetwork\.[a-z_]+/],
+    ['commands', /\bsystem\s*\.\s*run\b/],
+    ['environment', /\bsystem\s*\.\s*(?:has_|set_)?environment\b/],
   ]
   for (const file of sourceFiles) {
     const { externals, imports, code } = analyzeSource(file.text)
