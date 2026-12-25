@@ -7,6 +7,13 @@
     "checkedAt": "2026-12-08T15:37:46.635Z"
   },
   {
+    "name": "dates",
+    "version": "0.1.0",
+    "compiler": "0.1.8",
+    "status": "ok",
+    "checkedAt": "2026-12-25T07:11:08.668Z"
+  },
+  {
     "name": "mathanim",
     "version": "0.2.0",
     "compiler": "0.1.8",

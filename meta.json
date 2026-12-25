@@ -1,8 +1,8 @@
 {
-  "generation": 4,
-  "generatedAt": "2026-11-19T12:54:36.972Z",
-  "indexSha256": "29b15c42f193e14dad08fa8764051a10598f3e5f5516a2b258644df9b682e51c",
+  "generation": 5,
+  "generatedAt": "2026-12-25T07:11:08.668Z",
+  "indexSha256": "3106642f95836c323ac1f24369d1052824293f7f228b2a3551369532796f6a08",
   "compiler": "0.1.8",
-  "packages": 3,
-  "versions": 7
+  "packages": 4,
+  "versions": 8
 }

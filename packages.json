@@ -22,6 +22,20 @@
     ]
   },
   {
+    "name": "dates",
+    "description": "Calendar dates for Sarlin: parse, compare, move and format dates, with weekdays and ISO weeks",
+    "license": "MIT",
+    "repository": "https://github.com/TheRealSarin/sarlin-dates",
+    "compatible": true,
+    "compiler": "0.1.8",
+    "versions": [
+      {
+        "version": "0.1.0",
+        "commit": "10d463fd549cd2d481c3595a6c52b52eae10c6dc"
+      }
+    ]
+  },
+  {
     "name": "mathanim",
     "description": "Sequential SVG animations for math and explanatory scenes, built on the svg package",
     "license": "MIT",
