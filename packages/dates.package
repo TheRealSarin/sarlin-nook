@@ -1,0 +1,4 @@
+name: dates
+repository: https://github.com/TheRealSarin/sarlin-dates
+description: Calendar dates for Sarlin: parse, compare, move and format dates, with weekdays and ISO weeks
+license: MIT
