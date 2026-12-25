@@ -26,5 +26,12 @@
     "compiler": "0.1.8",
     "status": "ok",
     "checkedAt": "2026-12-19T06:24:01.871Z"
+  },
+  {
+    "name": "trig",
+    "version": "0.1.0",
+    "compiler": "0.1.8",
+    "status": "ok",
+    "checkedAt": "2026-12-25T07:11:32.160Z"
   }
 ]

@@ -73,5 +73,19 @@
         "commit": "d1210b10e168db1610d5cbec099b52af5b5e9ad7"
       }
     ]
+  },
+  {
+    "name": "trig",
+    "description": "Sine, cosine and other functions of angles, and 2D and 3D vectors, written in Sarlin",
+    "license": "MIT",
+    "repository": "https://github.com/TheRealSarin/sarlin-trig",
+    "compatible": true,
+    "compiler": "0.1.8",
+    "versions": [
+      {
+        "version": "0.1.0",
+        "commit": "3b3d871ee52bc200b1b5c0de451135b12111f595"
+      }
+    ]
   }
 ]

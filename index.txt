@@ -7,3 +7,4 @@ mathanim 0.2.0 https://github.com/TheRealSarin/sarlin-mathanim 288b18d66ce859cf7
 mathanim 0.1.0 https://github.com/TheRealSarin/sarlin-mathanim 1cc996337904a23fecfa9e0a0cc494a768b61971
 svg 0.2.0 https://github.com/TheRealSarin/sarlin-svg ed52f416b17b133ec0e11e7fa52fde7bec9fbb80
 svg 0.1.0 https://github.com/TheRealSarin/sarlin-svg d1210b10e168db1610d5cbec099b52af5b5e9ad7
+trig 0.1.0 https://github.com/TheRealSarin/sarlin-trig 3b3d871ee52bc200b1b5c0de451135b12111f595
