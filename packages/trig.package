@@ -1,0 +1,4 @@
+name: trig
+repository: https://github.com/TheRealSarin/sarlin-trig
+description: Sine, cosine and other functions of angles, and 2D and 3D vectors, written in Sarlin
+license: MIT
