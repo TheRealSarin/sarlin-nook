@@ -1,0 +1,4 @@
+name: markdown
+repository: https://github.com/TheRealSarin/sarlin-markdown
+description: Markdown to safe HTML for Sarlin: CommonMark with tables and strikethrough
+license: MIT
