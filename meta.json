@@ -2,7 +2,7 @@
   "generation": 7,
   "generatedAt": "2026-12-25T07:29:38.674Z",
   "indexSha256": "4f7f9c0274effc650fefe8e8956c74da99f306c857e1b647152b8c0724cb2cfa",
-  "compiler": "0.1.8",
+  "compiler": "0.1.9",
   "packages": 6,
   "versions": 10
 }
