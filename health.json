@@ -14,6 +14,13 @@
     "checkedAt": "2026-12-25T07:11:08.668Z"
   },
   {
+    "name": "markdown",
+    "version": "0.1.0",
+    "compiler": "0.1.8",
+    "status": "ok",
+    "checkedAt": "2026-12-25T07:29:38.674Z"
+  },
+  {
     "name": "mathanim",
     "version": "0.2.0",
     "compiler": "0.1.8",

@@ -36,6 +36,20 @@
     ]
   },
   {
+    "name": "markdown",
+    "description": "Markdown to safe HTML for Sarlin: CommonMark with tables and strikethrough",
+    "license": "MIT",
+    "repository": "https://github.com/TheRealSarin/sarlin-markdown",
+    "compatible": true,
+    "compiler": "0.1.8",
+    "versions": [
+      {
+        "version": "0.1.0",
+        "commit": "d8f8c263ed49a5a14f6092f910e7f3dc9f2e6f6e"
+      }
+    ]
+  },
+  {
     "name": "mathanim",
     "description": "Sequential SVG animations for math and explanatory scenes, built on the svg package",
     "license": "MIT",

@@ -1,6 +1,7 @@
 nook-catalogue 1
 csv	MIT	CSV tables with named columns, header and row validation, and file helpers for Sarlin
 dates	MIT	Calendar dates for Sarlin: parse, compare, move and format dates, with weekdays and ISO weeks
+markdown	MIT	Markdown to safe HTML for Sarlin: CommonMark with tables and strikethrough
 mathanim	MIT	Sequential SVG animations for math and explanatory scenes, built on the svg package
 svg	MIT	Build SVG artwork in Sarlin with embedded copyright and attribution metadata
 trig	MIT	Sine, cosine and other functions of angles, and 2D and 3D vectors, written in Sarlin
